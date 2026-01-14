@@ -1,0 +1,44 @@
+body {
+  scroll-behavior: smooth;
+}
+
+/* HOME */
+.home-section {
+  background: url("bg.jpg") no-repeat center center/cover;
+  height: 100vh;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.6);
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  object-fit: cover;
+}
+
+.quote {
+  font-style: italic;
+}
+
+/* SECTIONS */
+.section {
+  padding: 100px 0;
+}
+
+/* CARDS */
+.card {
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
