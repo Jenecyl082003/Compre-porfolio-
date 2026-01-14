@@ -42,3 +42,51 @@ body {
   transform: translateY(-10px);
   box-shadow: 0 10px 20px rgba(0,0,0,0.2);
 }
+
+/* INFORMATION BACKGROUND */
+.info-section {
+  background: url("info-bg.jpg") no-repeat center center/cover;
+  position: relative;
+}
+
+.info-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.9); /* light overlay */
+}
+
+.info-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* PROJECTS BACKGROUND */
+.projects-section {
+  background: url("projects-bg.jpg") no-repeat center center/cover;
+  position: relative;
+}
+
+.projects-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); /* dark overlay */
+}
+
+.projects-section .container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Make text readable on dark bg */
+.projects-section h2,
+.projects-section .card-title,
+.projects-section .card-text {
+  color: #fff;
+}
+
+.projects-section .card {
+  background-color: #ffffff;
+  color: #000;
+}
